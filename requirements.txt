@@ -1,0 +1,16 @@
+diffusers==0.31.0
+einops==0.8.0
+ftfy==6.3.1
+horovod==0.28.1
+huggingface_hub==0.26.5
+numpy==2.2.2
+Pillow==11.1.0
+regex==2024.11.6
+scikit_learn==1.6.1
+scipy==1.15.1
+scikit-image
+timm==1.0.14
+torch==2.5.1
+torchvision==0.20.1
+tqdm==4.67.1
+transformers==4.47.0
