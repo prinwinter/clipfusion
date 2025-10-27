@@ -1,6 +1,6 @@
 # CLIPFUSION
 
-Official Implementation of CLIP Meets Diffusion: A Synergistic Approach to Anomaly Detection
+Official Implementation for “CLIP Meets Diffusion: A Synergistic Approach to Anomaly Detection” (TMLR 2025)
 
 ## Environment
 
