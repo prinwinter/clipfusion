@@ -1,6 +1,12 @@
 # CLIPFUSION
 
-Official implementation for ["CLIP Meets Diffusion: A Synergistic Approach to Anomaly Detection"](https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DWpFzZNuQmg) (TMLR 2025)
+This repository contains the official implementation of the paper **CLIP Meets Diffusion: A Synergistic Approach to Anomaly Detection**.
+
+[[Paper]](https://openreview.net/forum?id=WpFzZNuQmg) | [[arXiv]](https://arxiv.org/abs/2506.11772)
+
+<p align="center">
+  <img src="clipfusion.svg" alt="Overview of CLIPFUSION" width="850">
+</p>
 
 ## Environment
 
