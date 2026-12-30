@@ -2,7 +2,7 @@
 
 This repository contains the official implementation of the paper **CLIP Meets Diffusion: A Synergistic Approach to Anomaly Detection**.
 
-[[Paper]](https://openreview.net/forum?id=WpFzZNuQmg) | [[arXiv]](https://arxiv.org/abs/2506.11772)
+[[Paper]](https://openreview.net/forum?id=WpFzZNuQmg)
 
 <p align="center">
   <img src="clipfusion.svg" alt="Overview of CLIPFUSION" width="850">
